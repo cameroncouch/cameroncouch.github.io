@@ -1,0 +1,9 @@
+FORM
+1. form validation
+2. captcha
+3. make reusable custom component
+
+CONTENT
+1. get placeholder text
+2. get hero image
+4. Auto-scrolling carousel of coaches and their name swapping out
